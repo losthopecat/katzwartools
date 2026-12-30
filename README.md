@@ -47,3 +47,5 @@ Everything in the menu except the swing timer's Enabled checkbox also has a comm
 | `/bshout` or `/sunder` + `sound on`, `off` | Play a sound when about to expire |
 
 `/wt reset`, `/ttl reset`, `/bshout reset` and `/sunder reset` restore that tracker's defaults and position. "Reset all" in the menu resets everything.
+
+![Main window](katzwartools.png)

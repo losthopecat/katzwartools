@@ -1,0 +1,12 @@
+## Interface: 11200
+## Title: KatzWarTools
+## Notes: Warrior swing timer, time to live, Battle Shout and Sunder Armor trackers for OctoWoW (1.12). Requires SuperWoW. Type /wt for options.
+## Author: katzie
+## Version: 1.3
+## SavedVariablesPerCharacter: WarriorToolsDB, WarriorToolsTTLDB, WarriorToolsShoutDB, WarriorToolsSunderDB
+
+katzwartools.lua
+timetolive.lua
+battleshout.lua
+sunder.lua
+options.lua

@@ -2,7 +2,7 @@
 
 Warrior trackers for OctoWoW and the 1.12 client, by katzie.
 
-- **Swing timer:** main hand and off hand bars. Shows a queued Heroic Strike or Cleave, and handles extra attacks and parry haste.
+- **Swing timer:** main hand and off hand bars. Shows a queued Heroic Strike or Cleave, and handles extra attacks and parry haste. Works for both 2h and dw.
 - **Time to live:** estimates when your target will die and when it will reach Execute range (20%).
 - **Battle Shout:** time left on the buff, or a warning in combat when it is missing.
 - **Sunder Armor:** stacks and time left on your target and on other mobs you or your group have sundered. Turned off in battlegrounds.

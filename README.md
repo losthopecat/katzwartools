@@ -43,6 +43,7 @@ Everything in the menu except the swing timer's Enabled checkbox also has a comm
 | `/sunder on`, `off` | Sunder Armor tracker |
 | `/sunder warn 0-30` | Turn red at this many seconds left |
 | `/sunder group on`, `off` | Add mobs sundered by your group |
+| `/sunder target on`, `off` | Only show your current target |
 | `/bshout` or `/sunder` + `flash on`, `off` | Flash when about to expire |
 | `/bshout` or `/sunder` + `sound on`, `off` | Play a sound when about to expire |
 

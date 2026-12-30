@@ -14,7 +14,7 @@ local UPDATE_EVERY = 0.1
 local MISS_WAIT = 0.3     -- wait this long for a miss message before refreshing
 local CAST_WAIT = 1       -- time for the debuff to appear after a cast
 
-local defaults = { enabled = true, warn = 8, group = true, flash = true, sound = true }
+local defaults = { enabled = true, warn = 8, group = true, target = false, flash = true, sound = true }
 local db
 
 -- Each mob: name, guid, mark, stacks,
@@ -244,7 +244,8 @@ local function Refresh()
 
   local shown = {}
   for _, mob in ipairs(mobs) do
-    if mob.stacks > 0 or (mob == current and UnitAffectingCombat("player")) then
+    if (mob.stacks > 0 and not db.target) or (mob == current
+      and (mob.stacks > 0 or UnitAffectingCombat("player"))) then
       table.insert(shown, mob)
     end
   end
@@ -357,6 +358,9 @@ local function Slash(msg)
   elseif cmd == "group" and (value == "on" or value == "off") then
     db.group = value == "on"
     Print("group: " .. value)
+  elseif cmd == "target" and (value == "on" or value == "off") then
+    db.target = value == "on"
+    Print("current target only: " .. value)
   elseif (cmd == "flash" or cmd == "sound") and (value == "on" or value == "off") then
     db[cmd] = value == "on"
     Print(cmd .. ": " .. value)
@@ -368,6 +372,7 @@ local function Slash(msg)
     Print("/sunder on | off")
     Print("/sunder warn 0-30 (" .. db.warn .. ") - turn red at this many seconds")
     Print("/sunder group on | off (" .. (db.group and "on" or "off") .. ") - add mobs your group sunders")
+    Print("/sunder target on | off (" .. (db.target and "on" or "off") .. ") - only show your current target")
     Print("/sunder flash on | off (" .. (db.flash and "on" or "off") .. ") - flash while red")
     Print("/sunder sound on | off (" .. (db.sound and "on" or "off") .. ") - play a sound when it turns red")
     Print("/sunder reset - restore defaults")
@@ -412,6 +417,7 @@ driver:SetScript("OnEvent", function()
     options = {
       { key = "enabled", label = "Enabled" },
       { key = "group", label = "Show group's sunders", tip = "Add mobs sundered by your party or raid, even if you never targeted them." },
+      { key = "target", label = "Current target only", tip = "Hide other mobs. Their sunders are still tracked, but do not flash or play a sound." },
       { key = "flash", label = "Flash when about to expire", tip = "Flashes from the moment it turns red." },
       { key = "sound", label = "Sound when about to expire", tip = "Plays once when it turns red." },
       { key = "warn", label = "Red at (seconds)", min = 0, max = DURATION, step = 1 },

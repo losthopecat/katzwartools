@@ -10,14 +10,13 @@ Warrior trackers for OctoWoW and the 1.12 client, by katzie.
 ## Requirements
 
 - [SuperWoW](https://github.com/balakethelock/SuperWoW)
-- A warrior; the addon does nothing on other classes
+- You need to be a warrior for it to work
 - An English client, since some features read the combat log
 
 ## Install
 
-1. Put this folder in `Interface\AddOns`. It must be named `katzwartools`.
-2. For the expiry sounds, the folder needs `shout.mp3` and `sunder.mp3`. Without them, those alerts are silent.
-3. Restart the game.
+1. Put this folder in `Interface\AddOns`. It must be named `katzwartools`. If you download zip, remove -main from foldername.
+2. For the expiry sounds, the folder needs `shout.mp3` and `sunder.mp3`. Without them, those alerts are silent. Feel free to use your own sounds. 
 
 ## Use
 

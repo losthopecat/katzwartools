@@ -49,3 +49,5 @@ Everything in the menu except the swing timer's Enabled checkbox also has a comm
 `/wt reset`, `/ttl reset`, `/bshout reset` and `/sunder reset` restore that tracker's defaults and position. "Reset all" in the menu resets everything.
 
 ![Main window](katzwartools.png)
+
+AI assistance was used to create this.

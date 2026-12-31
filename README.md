@@ -1,6 +1,6 @@
 # KatzWarTools
 
-Warrior trackers for OctoWoW and the 1.12 client, by katzie.
+Warrior trackers for OctoWoW and the 1.12 client, by losthopecat.
 
 - **Swing timer:** main hand and off hand bars. Shows a queued Heroic Strike or Cleave, and handles extra attacks and parry haste. Works for both 2h and dw.
 - **Time to live:** estimates when your target will die and when it will reach Execute range (20%).
